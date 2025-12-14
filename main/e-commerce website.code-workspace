@@ -1,0 +1,13 @@
+{
+    "folders": [
+		{
+			"path": "../../../Downloads/e-commerce website"
+		},
+		{
+			"path": ".."
+		}
+	],
+    "settings": {
+        "liveServer.settings.multiRootWorkspaceName": "frontend"
+    }
+}

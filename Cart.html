@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart / Checkout</title>
+    <link rel="stylesheet" href="/cart/style.css">
+</head>
+
+<body>
+
+    <div class="checkout-container">
+
+        <h1 class="title">Your Cart</h1>
+        <p class="subtitle">Review your items and place your order</p>
+
+        <!-- Cart Items -->
+        <div id="cart-items" class="checkout-card">
+            <!-- Items from localStorage will be injected here by JS -->
+        </div>
+
+        <!-- Delivery Address -->
+        <div class="input-row">
+            <label class="label">Delivery Address</label>
+            <input type="text" id="address" class="input-field" placeholder="Enter your delivery address">
+        </div>
+
+        <!-- Buttons -->
+        <div class="btn-row">
+            <button class="btn-primary">Order Now</button>
+            <button id="continueBtn" class="btn-secondary">Continue Shopping</button>
+
+        </div>
+
+    </div>
+    <h1 id="msg">Waiting...</h1>
+
+    <script src="/cart/Cart.js"></script>
+
+</body>
+
+</html>

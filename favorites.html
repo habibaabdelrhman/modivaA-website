@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MODIVA</title>
+
+    <!-- ========================= FONT AWESOME ========================= -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- ========================= GOOGLE FONTS ========================= -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- ========================= CUSTOM CSS ========================= -->
+    <link rel="stylesheet" href="/favourite/favorites.css">
+</head>
+
+<body>
+    <!-- ========================= HEADER ========================= -->
+    <header class="navbar">
+        <div class="logo">MODIVA</div>
+        <nav class="nav-right">
+            <div class="header-icons">
+                <a href="/favourite/favorites.html"><i class="fa-solid fa-heart"></i></a>
+
+                <a href="/favourite/favorites.html"><i class="fas fa-shopping-cart"></i></a>
+                <div class="menu-icon" id="menuBtn">☰</div>
+        </nav>
+    </header>
+
+
+    <!-- ========================= MAIN CONTENT ========================= -->
+    <main>
+        <!-- ================= HEADER SECTION ================= -->
+        <section class="favorites-header">
+            <div class="container">
+                <h1>Your Favorites</h1>
+                <p>All your favorite products in one place. Add them to your cart or remove them anytime.</p>
+            </div>
+        </section>
+
+        <!-- ================= FAVORITES GRID ================= -->
+        <section class="favorites-grid container" aria-label="Favorite Products">
+            <!-- Products will be dynamically loaded via JS -->
+        </section>
+    </main>
+
+
+    <!-- ========================= SCRIPTS ========================= -->
+    <script src="/favourite/fav.js"></script>
+</body>
+
+</html>
